@@ -44,14 +44,13 @@ A real-time auction platform where users compete to buy items in the final secon
 ### Prerequisites
 - Node.js 18+ 
 - npm or yarn
-- Docker (optional)
 
 ### Development Setup
 
 1. **Clone the repository**
 ```bash
 git clone https://github.com/TheBadshahKid/LEVICH_ASSIGNMENT.git
-cd LEVICH_ASSIGNMENT
+cd Bidding-main
 ```
 
 2. **Install Backend Dependencies**
@@ -157,7 +156,6 @@ LEVICH_ASSIGNMENT/
 │   │   ├── server.ts      # Express + Socket.io server
 │   │   ├── store.ts       # Data store with mutex
 │   │   └── types.ts       # TypeScript interfaces
-│   ├── Dockerfile
 │   ├── package.json
 │   └── tsconfig.json
 ├── frontend/
@@ -171,10 +169,8 @@ LEVICH_ASSIGNMENT/
 │   │   ├── App.tsx
 │   │   ├── main.tsx
 │   │   └── index.css
-│   ├── Dockerfile
 │   ├── nginx.conf
 │   └── package.json
-├── docker-compose.yml
 └── README.md
 ```
 
@@ -232,10 +228,3 @@ LEVICH_ASSIGNMENT/
 2. Set root directory to `frontend`
 3. Add environment variable: `VITE_SOCKET_URL=your-render-url`
 
-## 📄 License
-
-MIT License - feel free to use this project for learning and development.
-
----
-
-Built with ❤️ for LEVICH Assignment
