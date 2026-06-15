@@ -14,7 +14,7 @@ A real-time auction platform where users compete to buy items in the final secon
 ![Node.js](https://img.shields.io/badge/Node.js-20+-339933?logo=node.js)
 ![React](https://img.shields.io/badge/React-18+-61DAFB?logo=react)
 ![Socket.io](https://img.shields.io/badge/Socket.io-4.7-010101?logo=socket.io)
-![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?logo=docker)
+
 
 ## ✨ Features
 
@@ -78,16 +78,6 @@ npm run dev
 ```
 Frontend runs at `http://localhost:5173`
 
-### Docker Deployment
-
-```bash
-# Build and run both services
-docker-compose up --build
-
-# Access the app
-# Frontend: http://localhost:5173
-# Backend API: http://localhost:3001/items
-```
 
 ## 🏗️ Architecture
 
